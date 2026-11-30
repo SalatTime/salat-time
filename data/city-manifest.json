@@ -1,7 +1,7 @@
 {
   "source": "GeoNames cities500",
-  "updated": "2026-11-29T10:23:52.924326+00:00",
-  "cityCount": 237522,
+  "updated": "2026-11-30T11:35:34.348451+00:00",
+  "cityCount": 237527,
   "shards": 42210,
   "threshold": "population > 500 or administrative seats down to PPLA4"
 }
